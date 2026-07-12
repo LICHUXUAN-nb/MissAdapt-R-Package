@@ -1,0 +1,23 @@
+Package: MissAdapt
+Type: Package
+Title: Package Version of the MissAdapt Shiny Soft-Threshold Calculator
+Version: 0.1.0
+Authors@R: c(
+    person("Liyang", "Sun", role = "aut"),
+    person("Package", "Conversion", email = "noreply@example.com", role = c("cre", "ctb"))
+  )
+Author: Liyang Sun [aut],
+  Package Conversion [cre, ctb]
+Maintainer: Package Conversion <noreply@example.com>
+Description: Converts the calculation logic in the MissAdapt Shiny app into
+    ordinary R functions. The package keeps the lookup tables from the Shiny
+    app's grid.R and exposes step-by-step helpers for the adaptive
+    soft-threshold estimate, risk, regret, fixed-length confidence interval,
+    coverage, summary table, explanation text, and risk plot data.
+License: file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Imports:
+    graphics,
+    stats

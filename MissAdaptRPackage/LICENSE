@@ -1,0 +1,10 @@
+This is a local R package conversion of the MissAdapt Shiny app calculation
+logic for research auditing and learning.
+
+The source snapshot used for the implementation is the GitHub Shiny folder:
+https://github.com/lsun20/MissAdapt/tree/main/shiny
+
+No Zenodo code or lookup table is used in this package implementation.
+
+Please check the upstream MissAdapt repository for its own licensing terms
+before redistributing this converted package.
